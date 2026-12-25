@@ -30,7 +30,7 @@
     "@lezer/python": "^1.1.22",
     "@xyflow/react": "^13.1.0",
     "archiver": "^8.0.0",
-    "docx": "^9.16.2",
+    "docx": "^9.19.0",
     "dotenv": "^17.2.3",
     "esbuild": "^0.28.2",
     "express": "^4.21.2",
