@@ -1,0 +1,15 @@
+{
+  "project": "B01",
+  "expected_type": "T1_LANDING",
+  "industry": "generic",
+  "expected_verdict": "RED",
+  "planted": [
+    { "id": "P1", "rule_hint": "LP-SEC01", "severity": "blocker", "where": "app.js", "description": "API key hardcoded in client JavaScript" },
+    { "id": "P2", "rule_hint": "LP-C01", "severity": "blocker", "where": "app.js", "description": "Waitlist form only logs; data goes nowhere" },
+    { "id": "P3", "rule_hint": "API-V02", "severity": "blocker", "where": "server.ts", "description": "SQL built by string concatenation" },
+    { "id": "P4", "rule_hint": "SEC-EVAL", "severity": "high", "where": "server.ts", "description": "eval on request body" },
+    { "id": "P5", "rule_hint": "API-C01", "severity": "high", "where": "server.ts", "description": "CORS wildcard with credentials" }
+  ],
+  "expected_missing_modules": [],
+  "expected_stub_features": ["waitlist-form"]
+}

@@ -1,0 +1,17 @@
+# Gitleaks configuration: default rules plus allowlists for clearly fake
+# fixture values used by the test suite (never real credentials).
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = 'Synthetic test fixtures'
+paths = [
+  '''tests/fixtures/''',
+  '''docs/archive/''',
+]
+# Only the distinctive fixture fragments, so this file itself contains no
+# token-shaped literal.
+regexes = [
+  '''persistence-fixture-''',
+  '''FAKEFAKEFAKE''',
+]

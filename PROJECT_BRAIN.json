@@ -1,0 +1,37 @@
+{
+  "project": "ProjectDoctor",
+  "convertedFrom": "AEGIS",
+  "spec": "docs/ProjectDoctor-Specification.pdf",
+  "updated": "2026-12-21",
+  "stack": {
+    "frontend": "React 19 + Vite + Tailwind",
+    "backend": "Express 4 + TypeScript",
+    "database": "SQLite (node:sqlite, WAL)",
+    "tests": "Vitest + Python integration suites"
+  },
+  "decisions": ["D-001 stack mapping (proposed)", "D-002 spec PDF is source of truth", "D-003 spec-only features", "D-004 gate every phase", "D-005 no unverified claims"],
+  "verifiedBaseline": "see docs/FINAL_AUDIT_CHECKLIST.md",
+  "phases": [
+    { "id": "B0", "status": "partial", "note": "skeleton, health, settings and logs exist" },
+    { "id": "B1", "status": "partial", "note": "3 providers, no unified interface or council" },
+    { "id": "B2", "status": "partial", "note": "zip/git ingest, static facts and graphs" },
+    { "id": "B3", "status": "blocked", "note": "needs Docker sandbox" },
+    { "id": "B4", "status": "missing", "note": "benchmark and scoring" },
+    { "id": "B5", "status": "partial", "note": "rule packs, capabilities, rescue playbook" },
+    { "id": "B6", "status": "missing", "note": "20-type taxonomy detector" },
+    { "id": "B7", "status": "missing", "note": "document RAG" },
+    { "id": "B8", "status": "partial", "note": "architecture graph, no Mermaid export" },
+    { "id": "B9", "status": "partial", "note": "static detectors, no chain tracer" },
+    { "id": "B10", "status": "partial", "note": "generic rules, no per-type playbooks" },
+    { "id": "B11", "status": "missing", "note": "critic/verifier/council loop" },
+    { "id": "B12", "status": "missing", "note": "owner questionnaire" },
+    { "id": "B13", "status": "missing", "note": "research and freshness" },
+    { "id": "B14", "status": "partial", "note": "phases, prompts, control pack" },
+    { "id": "B15", "status": "missing", "note": "test generator" },
+    { "id": "B16", "status": "partial", "note": "DOCX/SARIF/JSON/CSV, no PDF" },
+    { "id": "B17", "status": "partial", "note": "run comparison, no tracker" },
+    { "id": "B18", "status": "missing", "note": "playbooks v2" },
+    { "id": "B19", "status": "missing", "note": "playbooks v3, crawler, binary analyzer" },
+    { "id": "B20", "status": "missing", "note": "benchmark scoreboard and release gate" }
+  ]
+}

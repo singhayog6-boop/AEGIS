@@ -1,0 +1,144 @@
+--- review-lint ---
+
+> aegis-ai@1.0.0 lint
+> tsc --noEmit
+
+
+
+--- review-tests ---
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  33 passed (33)
+   Start at  13:34:47
+   Duration  3.79s (tests 67%, import 26%, transform 6%)
+
+
+
+--- review-build ---
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-l3jmfoAc.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-CEHVWzhu.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-CvMLZl3S.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-D1AHWUoq.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-eQdO9mNM.js              0.24 kB │ gzip:   0.19 kB
+dist/assets/refresh-cw-CeU8HrCy.js                 0.31 kB │ gzip:   0.22 kB
+dist/assets/circle-x-snINvBwI.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-BBpM6ax8.js              8.61 kB │ gzip:   2.70 kB
+dist/assets/ProjectsScreen-CEGu_MYm.js             8.83 kB │ gzip:   2.57 kB
+dist/assets/IssuesScreen-D1Ki0zKx.js              10.07 kB │ gzip:   2.84 kB
+dist/assets/AnalysisWorkspaceScreen-DhvBxSLg.js   10.45 kB │ gzip:   3.04 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-BuH1Kg4i.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/AskAiScreen-DyQMjxYn.js               16.53 kB │ gzip:   5.14 kB
+dist/assets/EngineeringGapsScreen-CeGMXvk2.js     16.64 kB │ gzip:   3.83 kB
+dist/assets/ArchitectureScreen-CD91ocAk.js        55.64 kB │ gzip:  18.53 kB
+dist/assets/ExplorerScreen-CRkS38HC.js            66.66 kB │ gzip:  20.44 kB
+dist/assets/dist-cxU_VTzn.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-BxFGJycA.js                    286.49 kB │ gzip:  88.21 kB
+dist/assets/OverviewScreen-BkbKvIED.js           437.46 kB │ gzip: 121.17 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 1.06s
+
+
+--- review-repeat-1 ---
+Local model available Local LLM review � bounded excerpts only ['Does authentication verify the session or token, enforce expiry and honor logout? Suspected � verify (server.ts:3)', 'Does authorization enforce both ownership and the required role? Suspected � verify (service.ts:2)', 'Do input types, extra fields, empty values and bounds match the request schema? Suspected � verify', 'Are negative, zero and decimal amounts handled correctly, including rounding and refunds? Suspected � verify', 'Do repeated requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do parallel requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do failures roll back related writes and side effects? Suspected � verify (service.ts:2)', 'Are webhook signatures verified and repeat delivery handled safely? Suspected � verify', 'Are async operations awaited and cache entries scoped and invalidated? Suspected � verify (service.ts:2)', 'Are rate limits scoped to a trusted client identity? Suspected � verify']
+Real local model route and README checks persisted and appeared in the downloaded report.
+
+
+--- review-repeat-2 ---
+Local model available Local LLM review � bounded excerpts only ['Does authentication verify the session or token, enforce expiry and honor logout? Suspected � verify (server.ts:3)', 'Does authorization enforce both ownership and the required role? Suspected � verify (service.ts:2)', 'Do input types, extra fields, empty values and bounds match the request schema? Suspected � verify', 'Are negative, zero and decimal amounts handled correctly, including rounding and refunds? Suspected � verify', 'Do repeated requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do parallel requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do failures roll back related writes and side effects? Suspected � verify (service.ts:2)', 'Are webhook signatures verified and repeat delivery handled safely? Suspected � verify', 'Are async operations awaited and cache entries scoped and invalidated? Suspected � verify (service.ts:2)', 'Are rate limits scoped to a trusted client identity? Suspected � verify']
+Real local model route and README checks persisted and appeared in the downloaded report.
+
+
+--- review-repeat-3 ---
+Local model available Local LLM review � bounded excerpts only ['Does authentication verify the session or token, enforce expiry and honor logout? Suspected � verify (server.ts:3)', 'Does authorization enforce both ownership and the required role? Suspected � verify (service.ts:2)', 'Do input types, extra fields, empty values and bounds match the request schema? Suspected � verify', 'Are negative, zero and decimal amounts handled correctly, including rounding and refunds? Suspected � verify', 'Do repeated requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do parallel requests preserve the intended outcome? Suspected � verify (server.ts:3)', 'Do failures roll back related writes and side effects? Suspected � verify (service.ts:2)', 'Are webhook signatures verified and repeat delivery handled safely? Suspected � verify', 'Are async operations awaited and cache entries scoped and invalidated? Suspected � verify (service.ts:2)', 'Are rate limits scoped to a trusted client identity? Suspected � verify']
+Real local model route and README checks persisted and appeared in the downloaded report.
+
+
+--- logic-browser ---
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 4, 'indexingDurationMs': 89, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 10}, 'documentGenerationDurationMs': 173, 'analysisDurationMs': 291, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 2}
+01_Project_Audit_and_Remediation.docx 18562
+02_Engineering_Capabilities_and_Upgrade.docx 33158
+03_Complete_Project_Handbook.docx 16578
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 18562
+02_Engineering_Capabilities_and_Upgrade.docx 33158
+03_Complete_Project_Handbook.docx 16578
+01_Project_Audit_and_Remediation.docx 18562
+02_Engineering_Capabilities_and_Upgrade.docx 33158
+03_Complete_Project_Handbook.docx 16578
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 18561
+02_Engineering_Capabilities_and_Upgrade.docx 33158
+03_Complete_Project_Handbook.docx 16579
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-uh8lktlp
+Both prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+--- After excerpt limits changed ---
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/REDACTED/Documents/Codex/2026-12-13/files-mentioned-by-the-user-untitled/outputs/aegis
+
+
+ Test Files  2 passed (2)
+      Tests  33 passed (33)
+   Start at  13:41:53
+   Duration  1.61s (tests 55%, import 39%, transform 6%)
+
+
+--- Live shop-backend result ---
+{
+  "status": "PARTIAL",
+  "id": "run_d264721ea5d2",
+  "routeReview": {
+    "discovered": 13,
+    "reviewed": 0,
+    "suspected": 130
+  },
+  "reports": 200
+}
+
+Route review outcomes: 3 timeouts and 10 routes beyond the run budget.

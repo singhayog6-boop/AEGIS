@@ -1,0 +1,19 @@
+ RUN  v5.1.2 C:/Users/REDACTED/Documents/Codex/2026-12-13/files-mentioned-by-the-user-untitled/outputs/aegis
+
+
+ Test Files  2 passed (2)
+      Tests  35 passed (35)
+   Start at  20:21:09
+   Duration  1.31s (tests 54%, import 35%, transform 10%, worker 1%)
+
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 365ms
+Evidence folder C:\Users\REDACTED\AppData\Local\Temp\aegis-test-ei35uzw1
+Custom product intent, disconnected workflow, API, browser, three reports, approved UPR and restart verified.
+Static reference, custom service, hybrid UI/API and unknown-purpose fixtures received distinct evidence-driven assessments.

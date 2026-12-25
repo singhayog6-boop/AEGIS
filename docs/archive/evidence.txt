@@ -1,0 +1,139 @@
+Clean installation and resolved direct packages
+v24.20.0
+11.19.0
+
+added 308 packages in 8s
+
+51 packages are looking for funding
+  run `npm fund` for details
+aegis-ai@1.0.0 <repository>
+├── @google/genai@3.9.0
+├── @tailwindcss/vite@4.3.5
+├── @types/archiver@8.0.0
+├── @types/express@4.17.25
+├── @types/multer@2.3.0
+├── @types/node@22.20.8
+├── @types/react-dom@19.3.0
+├── @types/react@19.3.3
+├── @types/yauzl@3.4.0
+├── @vitejs/plugin-react@6.3.1
+├── @xyflow/react@13.1.0
+├── archiver@8.0.0
+├── autoprefixer@10.7.1
+├── docx@9.16.2
+├── dotenv@17.4.2
+├── esbuild@0.28.2
+├── express@4.22.3
+├── lucide-react@0.546.0
+├── motion@12.43.0
+├── multer@2.5.0
+├── react-dom@19.3.1
+├── react-resizable-panels@4.27.3
+├── react@19.3.1
+├── recharts@3.11.3
+├── sonner@2.0.8
+├── tailwindcss@4.3.5
+├── tsx@4.23.16
+├── typescript@7.0.2
+├── vite@8.4.2
+├── vitest@5.1.2
+├── yauzl@3.4.0
+└── zod@4.6.7
+
+
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+finaltype
+
+> aegis-ai@1.0.0 lint
+> tsc --noEmit
+
+
+check
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  24 passed (24)
+   Start at  12:18:48
+   Duration  2.20s (tests 51%, import 40%, transform 8%, worker 1%)
+
+
+build2
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2293 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     1.20 kB │ gzip:   0.53 kB
+dist/assets/index-DP1byvBt.css     47.25 kB │ gzip:   8.85 kB
+dist/assets/index-C7a9Szxl.js   1,127.24 kB │ gzip: 332.01 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 1.11s
+
+flow2
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 4, 'indexingDurationMs': 142, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'documentGenerationDurationMs': 293, 'analysisDurationMs': 470, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 0}
+01_Project_Audit_and_Remediation.docx 19428
+02_Engineering_Capabilities_and_Upgrade.docx 28673
+03_Complete_Project_Handbook.docx 16408
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 19429
+02_Engineering_Capabilities_and_Upgrade.docx 28671
+03_Complete_Project_Handbook.docx 16407
+01_Project_Audit_and_Remediation.docx 19429
+02_Engineering_Capabilities_and_Upgrade.docx 28671
+03_Complete_Project_Handbook.docx 16407
+Persistence, database integrity, canonical prompt, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-k_5xiaq8
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+previewlog
+01_Project_Audit_and_Remediation.docx 9 pages
+02_Engineering_Capabilities_and_Upgrade.docx 13 pages
+03_Complete_Project_Handbook.docx 6 pages
+npm.cmd start on 127.0.0.1 port 38238, production mode. GET / returned 200. GET /api/health returned 200.
+{
+  "status": "ok",
+  "database": "connected",
+  "projectsCount": 0,
+  "timestamp": "2026-12-13T06:51:25.584Z"
+}

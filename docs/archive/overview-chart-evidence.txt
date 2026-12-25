@@ -1,0 +1,12 @@
+CH01 {'Critical': 1, 'High': 0, 'Medium': 0, 'Low': 0, 'Informational': 1}
+CH02 {'Code Hygiene & Dead Code': 1, 'Syntax & Build Integrity': 1}
+CH03 {'Confirmed': 1, 'Suspected': 1}
+CH04 {'Backend source': 1, 'Configuration': 1, 'Documentation': 1, 'Frontend source': 1, 'Shared source': 1}
+CH05 {'Node.js': 2, 'JavaScript': 1, 'React': 1}
+CH06 {'PRESENT EVIDENCED': 0, 'PRESENT UNVERIFIED': 0, 'DEFECTIVE': 0, 'PARTIAL': 1, 'MISSING': 6, 'UNKNOWN': 6, 'NOT APPLICABLE': 12}
+CH07 {'P0': 2, 'P1': 4, 'P2': 1, 'P3': 0}
+CH08 {'Meaningful Indexed': 5, 'Excluded (Deps/Build/Binary)': 1}
+CH09 {'Core': 2}
+CH10 {'understanding #1 (failed)': 123}
+CH11 {'Ready': 3, 'Failed': 0, 'Unavailable': 0}
+All 11 chart values match saved run data. Excluded entries and scoped provider durations verified.

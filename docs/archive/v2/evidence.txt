@@ -1,0 +1,96 @@
+
+--- v2-build ---
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-CvPOgjUP.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-Bept86dv.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-B2wWMatc.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-CWJuhWKI.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-DVWTTPeg.js              0.24 kB │ gzip:   0.19 kB
+dist/assets/refresh-cw-BM9P0WHY.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-DN2UFiU-.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-B9KHCSR8.js              8.61 kB │ gzip:   2.70 kB
+dist/assets/ProjectsScreen-Dg_hfiYX.js             8.83 kB │ gzip:   2.57 kB
+dist/assets/IssuesScreen-BrN2OjD7.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-CNEBKChT.js   10.55 kB │ gzip:   3.08 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-DJdD9yI0.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/EngineeringGapsScreen-sqQcl984.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/AskAiScreen-BikorXhc.js               17.52 kB │ gzip:   5.42 kB
+dist/assets/ArchitectureScreen-NHzgIbtW.js        55.64 kB │ gzip:  18.52 kB
+dist/assets/ExplorerScreen-DolK2M9x.js            66.66 kB │ gzip:  20.44 kB
+dist/assets/dist-DqsO1b6K.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-CjAR8HoQ.js                    287.14 kB │ gzip:  88.45 kB
+dist/assets/OverviewScreen-CRArWvxD.js           439.00 kB │ gzip: 121.63 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 494ms
+
+
+--- v2-product ---
+Evidence folder <user>\AppData\Local\Temp\aegis-test-xzf3nq4l
+E-commerce profile, candidate roles and checkout evidence verified through API, browser and three DOCX reports. UPR-1.0 matched. Saved assessment survived restart.
+
+
+--- v2-accept ---
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 3, 'indexingDurationMs': 112, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 10}, 'documentGenerationDurationMs': 190, 'analysisDurationMs': 340, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 3}
+01_Project_Audit_and_Remediation.docx 20602
+02_Engineering_Capabilities_and_Upgrade.docx 33356
+03_Complete_Project_Handbook.docx 16729
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 20602
+02_Engineering_Capabilities_and_Upgrade.docx 33357
+03_Complete_Project_Handbook.docx 16729
+01_Project_Audit_and_Remediation.docx 20602
+02_Engineering_Capabilities_and_Upgrade.docx 33357
+03_Complete_Project_Handbook.docx 16729
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 20604
+02_Engineering_Capabilities_and_Upgrade.docx 33356
+03_Complete_Project_Handbook.docx 16729
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-lui5f0r4
+Both prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+
+--- v2-matrix ---
+<user>\AppData\Local\Temp\aegis-test-jfcfswjk
+Static 2 files 0 confirmed 25 controls 241 ms [10511, 30078, 6755] run_abaaed6ca744
+ReactNode 3 files 0 confirmed 25 controls 208 ms [12090, 46469, 7154] run_7c3bf61a544f
+Python 3 files 0 confirmed 25 controls 96 ms [12269, 35268, 7169] run_08de1c27e43d
+Mixed 6 files 0 confirmed 25 controls 95 ms [14204, 8747, 47289] run_fad289f3439c
+Monorepo 7 files 0 confirmed 25 controls 109 ms [14591, 49013, 9729] run_f503e5ea08fa
+Large 321 files 0 confirmed 25 controls 1118 ms [25842, 922675, 88498] run_c798b2ac3407
+Incomplete 2 files 1 confirmed 25 controls 148 ms [12793, 31450, 6944] run_3c1f986769a0
+Defects 32 files 32 confirmed 25 controls 291 ms [162359, 25805, 18396] run_810cfc1c60d2
+Privacy 5 files 0 confirmed 25 controls 100 ms [16352, 47688, 7972] run_9f3126a849f9

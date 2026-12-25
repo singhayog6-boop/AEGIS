@@ -1,0 +1,228 @@
+
+--- Baseline Vitest ---
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  24 passed (24)
+   Start at  12:28:27
+   Duration  2.40s (tests 54%, import 39%, transform 6%, worker 1%)
+
+
+
+--- Baseline HTTP and browser workflow ---
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 4, 'indexingDurationMs': 141, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'documentGenerationDurationMs': 314, 'analysisDurationMs': 497, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 0}
+01_Project_Audit_and_Remediation.docx 19425
+02_Engineering_Capabilities_and_Upgrade.docx 28670
+03_Complete_Project_Handbook.docx 16409
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 19426
+02_Engineering_Capabilities_and_Upgrade.docx 28670
+03_Complete_Project_Handbook.docx 16408
+01_Project_Audit_and_Remediation.docx 19426
+02_Engineering_Capabilities_and_Upgrade.docx 28670
+03_Complete_Project_Handbook.docx 16408
+Persistence, database integrity, canonical prompt, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-lx2n6p7g
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+
+--- Clean install and final acceptance ---
+v24.20.0
+11.19.0
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 318 packages in 8s
+
+51 packages are looking for funding
+  run `npm fund` for details
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+aegis-ai@1.0.0 <repository>
+├── @babel/parser@8.1.7
+├── @dagrejs/dagre@3.1.5
+├── @google/genai@3.9.0
+├── @lezer/python@1.1.22
+├── @tailwindcss/vite@4.3.5
+├── @types/archiver@8.0.0
+├── @types/express@4.17.25
+├── @types/multer@2.3.0
+├── @types/node@22.20.8
+├── @types/react-dom@19.3.0
+├── @types/react@19.3.3
+├── @types/yauzl@3.4.0
+├── @vitejs/plugin-react@6.3.1
+├── @xyflow/react@13.1.0
+├── archiver@8.0.0
+├── autoprefixer@10.7.1
+├── docx@9.16.2
+├── dotenv@17.4.2
+├── esbuild@0.28.2
+├── express@4.22.3
+├── lucide-react@0.546.0
+├── motion@12.43.0
+├── multer@2.5.0
+├── react-dom@19.3.1
+├── react-resizable-panels@4.27.3
+├── react@19.3.1
+├── recharts@3.11.3
+├── sonner@2.0.8
+├── tailwindcss@4.3.5
+├── tsx@4.23.16
+├── typescript@7.0.2
+├── vite@8.4.2
+├── vitest@5.1.2
+├── yauzl@3.4.0
+└── zod@4.6.7
+
+
+> aegis-ai@1.0.0 lint
+> tsc --noEmit
+
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  27 passed (27)
+   Start at  12:39:53
+   Duration  1.23s (tests 46%, import 31%, transform 22%)
+
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.20 kB │ gzip:   0.53 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-Q8MaAbmd.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-4pvrFn1u.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-DyjwpCl2.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-CYn0WchN.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-IKWiCxca.js              0.24 kB │ gzip:   0.18 kB
+dist/assets/refresh-cw-CSM1tgsu.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-P1Awc7D6.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-Bh3eX7Ha.js              8.64 kB │ gzip:   2.71 kB
+dist/assets/ProjectsScreen-DhyLV18E.js             8.83 kB │ gzip:   2.56 kB
+dist/assets/IssuesScreen-CyTRQ2aI.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-IGYkM7BC.js   10.45 kB │ gzip:   3.04 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-B-cTQlBD.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/AskAiScreen-0ypfMguC.js               16.53 kB │ gzip:   5.14 kB
+dist/assets/EngineeringGapsScreen-BnuiTZrA.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/ArchitectureScreen-Cvz6SvmR.js        55.64 kB │ gzip:  18.52 kB
+dist/assets/ExplorerScreen-7v-Cv_IJ.js            66.66 kB │ gzip:  20.43 kB
+dist/assets/dist-Chi5H4oe.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-CKFat6Hu.js                    286.49 kB │ gzip:  88.21 kB
+dist/assets/OverviewScreen-CSG1t-IY.js           437.20 kB │ gzip: 121.06 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 425ms
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 1, 'indexingDurationMs': 78, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'documentGenerationDurationMs': 127, 'analysisDurationMs': 227, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 2}
+01_Project_Audit_and_Remediation.docx 19547
+02_Engineering_Capabilities_and_Upgrade.docx 33162
+03_Complete_Project_Handbook.docx 16593
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 19548
+02_Engineering_Capabilities_and_Upgrade.docx 33163
+03_Complete_Project_Handbook.docx 16592
+01_Project_Audit_and_Remediation.docx 19548
+02_Engineering_Capabilities_and_Upgrade.docx 33163
+03_Complete_Project_Handbook.docx 16592
+Persistence, database integrity, canonical prompt, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 19546
+02_Engineering_Capabilities_and_Upgrade.docx 33161
+03_Complete_Project_Handbook.docx 16592
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-ueju1cx9
+All three prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+Acceptance script finished
+
+
+--- Nine project fixture matrix ---
+<user>\AppData\Local\Temp\aegis-test-7krg_49j
+Static 2 files 0 confirmed 25 controls 179 ms [9485, 29821, 6562] run_30b4318af4ec
+ReactNode 3 files 0 confirmed 25 controls 204 ms [46145, 9260, 6849] run_bedd958d5b33
+Python 3 files 0 confirmed 25 controls 105 ms [34978, 6898, 9459] run_e302ec4b0f8d
+Mixed 6 files 0 confirmed 25 controls 104 ms [9652, 46969, 8446] run_15aa328f571d
+Monorepo 7 files 0 confirmed 25 controls 106 ms [48703, 9839, 9418] run_842bfe3c7965
+Large 321 files 0 confirmed 25 controls 897 ms [916368, 25595, 92664] run_d786be24b8b7
+Incomplete 2 files 1 confirmed 25 controls 73 ms [31183, 11786, 6750] run_7dc32dd7f0bf
+Defects 32 files 32 confirmed 25 controls 191 ms [18221, 161125, 25566] run_f5e44732ac38
+Privacy 5 files 0 confirmed 25 controls 85 ms [11859, 47364, 7667] run_e7136a11b113
+
+
+--- Process interruption and recovery ---
+<user>\AppData\Local\Temp\aegis-test-3t56fe1i
+Extraction interrupted, no project published
+INDEXING interruption recorded after restart
+INDEXING retry and download passed
+MAPPING interruption recorded after restart
+MAPPING retry and download passed
+GENERATING_PROMPTS interruption recorded after restart
+GENERATING_PROMPTS retry and download passed
+GENERATING_DOCUMENTS interruption recorded after restart
+GENERATING_DOCUMENTS retry and download passed
+Active cancellation retained after worker exit
+
+
+--- Monorepo reports rendered in Word ---
+01_Project_Audit_and_Remediation.docx 7 pages
+02_Engineering_Capabilities_and_Upgrade.docx 17 pages
+03_Complete_Project_Handbook.docx 6 pages
+
+
+--- Live production health check ---
+{
+  "status": "ok",
+  "database": "connected",
+  "projectsCount": 0,
+  "timestamp": "2026-12-13T07:10:42.64Z"
+}

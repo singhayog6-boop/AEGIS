@@ -1,0 +1,254 @@
+
+=== TypeScript check :: PASS (1.3s) ===
+
+> aegis-ai@1.0.0 lint
+> tsc --noEmit
+
+
+
+=== Unit tests (42) :: PASS (2.7s) ===
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/REDACTED/OneDrive/Documents/Default Project/AEGIS-Windows-OpenRouter/aegis
+
+
+ Test Files  6 passed (6)
+      Tests  84 passed (84)
+   Start at  13:31:26
+   Duration  1.50s (tests 54%, import 36%, transform 9%, worker 1%)
+
+
+
+=== Production build :: PASS (1.8s) ===
+
+> aegis-ai@1.0.0 build
+> vite build
+
+[36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CErLc4Z_.css                    47.99 kB │ gzip:   8.96 kB
+dist/assets/square-DdPgFjGP.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-Bm9Jpsua.js                     0.16 kB │ gzip:   0.15 kB
+dist/assets/copy-68knr0gu.js                       0.22 kB │ gzip:   0.19 kB
+dist/assets/arrow-up-down-DqH88-iu.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-ByuPkEOy.js              0.24 kB │ gzip:   0.18 kB
+dist/assets/refresh-cw-rrkpEp85.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-5MAi30wL.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-BFYzAnje.js              8.61 kB │ gzip:   2.70 kB
+dist/assets/ProjectsScreen-DpqvFZu2.js             8.83 kB │ gzip:   2.56 kB
+dist/assets/IssuesScreen-CgXXgjvC.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-BM8di9JX.js   14.58 kB │ gzip:   4.63 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/EngineeringGapsScreen-LSmApHbt.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/AskAiScreen-BX9fUI9K.js               19.45 kB │ gzip:   5.93 kB
+dist/assets/SettingsScreen-DNJpnda1.js            21.77 kB │ gzip:   4.71 kB
+dist/assets/ArchitectureScreen-BZE3L2FT.js        55.83 kB │ gzip:  18.60 kB
+dist/assets/ExplorerScreen-ByJtTPb5.js            66.89 kB │ gzip:  20.52 kB
+dist/assets/dist-QAw2olJB.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-C1uqyCoY.js                    287.72 kB │ gzip:  88.56 kB
+dist/assets/OverviewScreen-B5ks7Zrx.js           440.39 kB │ gzip: 121.93 kB
+
+[32m✓ built in 824ms[39m
+[33m[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+[39m
+
+
+=== acceptance.py :: PASS (10.2s) ===
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 2, 'indexingDurationMs': 96, 'coverage': [{'path': 'README.md', 'language': 'Markdown', 'syntax': 'not parsed', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'Markdown': {'indexed': 1, 'parsed': 0}, 'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 0}, 'documentGenerationDurationMs': 224, 'analysisDurationMs': 384, 'aiComplete': False, 'meaningfulCount': 6, 'limitations': 7}
+Offline processing: 384 ms; 11 timed stages; zero Gemini calls and zero local model checks
+Cloud consent with no configured provider recorded zero calls and stayed partial
+README-only pending review and no-candidate review distinguished
+Both prompts consume saved route and README evidence after the review stage
+Ask AI local data returned cited results without consent, external calls, or model telemetry
+01_Project_Audit_and_Remediation.docx 21363
+02_Engineering_Capabilities_and_Upgrade.docx 39477
+03_Complete_Project_Handbook.docx 17423
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 21364
+02_Engineering_Capabilities_and_Upgrade.docx 39479
+03_Complete_Project_Handbook.docx 17425
+01_Project_Audit_and_Remediation.docx 21364
+02_Engineering_Capabilities_and_Upgrade.docx 39479
+03_Complete_Project_Handbook.docx 17425
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 21365
+02_Engineering_Capabilities_and_Upgrade.docx 39479
+03_Complete_Project_Handbook.docx 17425
+Historical evidence and prompts retained after second run and regeneration
+Write rate limit and Retry-After passed
+
+
+=== browser suite :: PASS (31.4s) ===
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 3, 'indexingDurationMs': 118, 'coverage': [{'path': 'README.md', 'language': 'Markdown', 'syntax': 'not parsed', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'Markdown': {'indexed': 1, 'parsed': 0}, 'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 0}, 'documentGenerationDurationMs': 168, 'analysisDurationMs': 318, 'aiComplete': False, 'meaningfulCount': 6, 'limitations': 7}
+Offline processing: 318 ms; 11 timed stages; zero Gemini calls and zero local model checks
+Cloud consent with no configured provider recorded zero calls and stayed partial
+README-only pending review and no-candidate review distinguished
+Both prompts consume saved route and README evidence after the review stage
+Ask AI local data returned cited results without consent, external calls, or model telemetry
+01_Project_Audit_and_Remediation.docx 21365
+02_Engineering_Capabilities_and_Upgrade.docx 39472
+03_Complete_Project_Handbook.docx 17421
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 21365
+02_Engineering_Capabilities_and_Upgrade.docx 39473
+03_Complete_Project_Handbook.docx 17422
+01_Project_Audit_and_Remediation.docx 21365
+02_Engineering_Capabilities_and_Upgrade.docx 39473
+03_Complete_Project_Handbook.docx 17422
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 21365
+02_Engineering_Capabilities_and_Upgrade.docx 39472
+03_Complete_Project_Handbook.docx 17422
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location C:\Users\REDACTED\AppData\Local\Temp\aegis-test-nbbuy58t
+Pipeline separates local processing and recorded model results
+Both prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+
+=== audit_acceptance.py :: PASS (1.8s) ===
+{'fallback_literal_visible': False, 'changed_report_status': 'UNAVAILABLE'}
+Source display redacts fallback, rejects changed source, and regenerated reports recover status and downloads.
+
+
+=== stage_integrity.py :: PASS (2.4s) ===
+understand_project COMPLETED 3 3 ['Local stack classification finished.', '1 files without grammar-level parsing. See run metrics for file coverage.', 'Cloud AI processing was not authorized for this run; deterministic static understanding applied.']
+review_routes PARTIAL 3 1 ['Local model review disabled', 'The server has no local review model selected. Static analysis ran without model inference.', '0/10 route model checks validated across 0/1 fully reviewed routes.', '0/1 README rule candidates reviewed by the model.']
+generate_documents COMPLETED 223 3 []
+validate_outputs COMPLETED 4 3 ['Stored report files checked against recorded sizes and hashes.']
+Archive modification blocked a new analysis
+
+
+=== local_route_review.py :: PASS (124.3s) ===
+Stage durations {'understand_project': 4, 'review_routes': 35059, 'generate_documents': 180, 'validate_outputs': 2}
+Local model available Local LLM review � bounded excerpts only ['Does authentication verify the session or token, enforce expiry and honor logout? Suspected � insufficient evidence to resolve this check', 'Does authorization enforce both ownership and the required role? Suspected � insufficient evidence to resolve this check', 'Do input types, extra fields, empty values and bounds match the request schema? Suspected � insufficient evidence to resolve this check', 'Are negative, zero and decimal amounts handled correctly, including rounding and refunds? Suspected � insufficient evidence to resolve this check', 'Do repeated requests preserve the intended outcome? Suspected � insufficient evidence to resolve this check', 'Do parallel requests preserve the intended outcome? Suspected � insufficient evidence to resolve this check', 'Do failures roll back related writes and side effects? Suspected � insufficient evidence to resolve this check', 'Are webhook signatures verified and repeat delivery handled safely? Suspected � insufficient evidence to resolve this check', 'Are async operations awaited and cache entries scoped and invalidated? Suspected � insufficient evidence to resolve this check', 'Are rate limits scoped to a trusted client identity? Suspected � insufficient evidence to resolve this check']
+Business logic status after accepted model checks: MODEL_REVIEWED
+Real local model route and README checklist appeared in the downloaded report.
+Restart and Retry reused saved route batches: 4
+
+
+=== product_intelligence.py :: PASS (9.0s) ===
+Evidence folder C:\Users\REDACTED\AppData\Local\Temp\aegis-test-o_hxevq7
+Custom product intent, disconnected workflow, API, browser, three reports, approved UPR and restart verified.
+Five fixtures retained all 22 departments, grounded file references and partial acceptance when verification was incomplete.
+
+
+=== master_product_matrix.py :: PASS (6.7s) ===
+Education passed
+Healthcare passed
+Portfolio passed
+SaaS passed
+AIWorkflow passed
+Booking passed
+Internal passed
+Social passed
+DeveloperTools passed
+Custom passed
+Commerce passed
+DisconnectedUI passed
+SyntaxFixture passed
+13 product variants passed. Known syntax defect and clean syntax cases distinguished. This matrix does not assess runtime or industry compliance.
+
+
+=== charts.py :: PASS (5.2s) ===
+CH01 {'Critical': 1, 'High': 0, 'Medium': 0, 'Low': 0, 'Informational': 1}
+CH02 {'Code Hygiene & Dead Code': 1, 'Syntax & Build Integrity': 1}
+CH03 {'Confirmed': 1, 'Suspected': 1}
+CH04 {'Backend source': 1, 'Configuration': 1, 'Documentation': 1, 'Frontend source': 1, 'Shared source': 1}
+CH05 {'Node.js': 2, 'JavaScript': 1, 'React': 1}
+CH06 {'PRESENT EVIDENCED': 0, 'PRESENT UNVERIFIED': 0, 'DEFECTIVE': 0, 'PARTIAL': 1, 'MISSING': 6, 'UNKNOWN': 6, 'NOT APPLICABLE': 12}
+CH07 {'P0': 2, 'P1': 4, 'P2': 1, 'P3': 0}
+CH08 {'Meaningful Indexed': 5, 'Excluded (Deps/Build/Binary)': 1}
+CH09 {'Core': 2}
+CH10 {'understanding #1 (failed)': 123}
+CH11 {'Ready': 3, 'Failed': 0, 'Unavailable': 0}
+All 11 chart values match saved run data. Excluded entries and scoped provider durations verified.
+
+
+=== complex.py :: PASS (12.5s) ===
+Complex 2809 files 1 confirmed 25 controls 5973 ms [204221, 750960, 439790] run_86aedc05bce6
+2809 files 2805 edges 12.22 seconds total; 3 complete downloads during regeneration
+
+
+=== recovery.py :: PASS (13.6s) ===
+C:\Users\REDACTED\AppData\Local\Temp\aegis-test-4k5y61s3
+Extraction interrupted, no project published
+INDEXING interruption recorded after restart
+INDEXING retry and download passed
+MAPPING interruption recorded after restart
+MAPPING retry and download passed
+GENERATING_PROMPTS interruption recorded after restart
+GENERATING_PROMPTS retry and download passed
+GENERATING_DOCUMENTS interruption recorded after restart
+GENERATING_DOCUMENTS retry and download passed
+Active cancellation retained after worker exit
+
+
+=== prompt_consistency.py :: PASS (2.1s) ===
+Prompt content identical across 3 independent runs after ID/timestamp normalization.
+
+
+=== provider_persistence.py :: PASS (8.3s) ===
+Connected: google/gemma-4-31b-it:free operational= True
+After restart: google/gemma-4-31b-it:free operational= True models= 11
+Disconnect clears persistence.
+
+
+=== local_fallback.py :: PASS (153.7s) ===
+Local model used for: project_understanding
+Run status: PARTIAL | department gate: ['Department evidence gate incomplete: 5 partially analyzed, 8 without evidence, 7 not applicable.']
+
+
+=== triple backend :: PASS (5.6s) ===
+ANALYSIS: PARTIAL | 11 stages | 2 findings | 3 reports | 0 model calls
+OVERVIEW: Full-Stack Web Application | 22 departments | {'PARTIAL': 16, 'UNKNOWN': 6} | Business logic: PARTIAL
+ASK AI: saved project data | 299 chars | 1 citations
+BROWSER: Overview rendered 11 chart cards without page errors
+PASS: all features verified in backend mode.
+
+
+=== triple local :: PASS (151.9s) ===
+ANALYSIS: PARTIAL | 11 stages | 2 findings | 3 reports | 0 model calls
+OVERVIEW: Full-Stack Web Application | 22 departments | {'PARTIAL': 8, 'MODEL_REVIEWED': 8, 'UNKNOWN': 6} | Business logic: MODEL_REVIEWED
+ASK AI: saved project data | 297 chars | 1 citations
+BROWSER: Overview rendered 11 chart cards without page errors
+PASS: all features verified in local mode.
+
+
+=== triple cloud :: PASS (0.6s) ===
+SKIP: VERIFY_MODE=cloud needs OPENROUTER_API_KEY. Backend and local modes were verified separately.
+
+
+=== live_cloud.py :: PASS (0.5s) ===
+SKIP: Live cloud AI reasoning needs a real key. Set OPENROUTER_API_KEY (or connect a key in Settings and export it before running this script).

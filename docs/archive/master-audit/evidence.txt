@@ -1,0 +1,192 @@
+=== master-runtime ===
+v24.20.0
+11.19.0
+aegis-ai@1.0.0 <SOURCE>
+├── @babel/parser@8.1.7
+├── @dagrejs/dagre@3.1.5
+├── @google/genai@3.9.0
+├── @lezer/python@1.1.22
+├── @tailwindcss/vite@4.3.5
+├── @types/archiver@8.0.0
+├── @types/express@4.17.25
+├── @types/multer@2.3.0
+├── @types/node@22.20.8
+├── @types/react-dom@19.3.0
+├── @types/react@19.3.3
+├── @types/yauzl@3.4.0
+├── @vitejs/plugin-react@6.3.1
+├── @xyflow/react@13.1.0
+├── archiver@8.0.0
+├── autoprefixer@10.7.1
+├── docx@9.16.2
+├── dotenv@17.4.2
+├── esbuild@0.28.2
+├── express@4.22.3
+├── lucide-react@0.546.0
+├── motion@12.43.0
+├── multer@2.5.0
+├── react-dom@19.3.1
+├── react-resizable-panels@4.27.3
+├── react@19.3.1
+├── recharts@3.11.3
+├── sonner@2.0.8
+├── tailwindcss@4.3.5
+├── tsx@4.23.16
+├── typescript@7.0.2
+├── vite@8.4.2
+├── vitest@5.1.2
+├── yauzl@3.4.0
+└── zod@4.6.7
+
+=== audit-before ===
+{'fallback_literal_visible': True, 'changed_report_status': 'READY'}
+
+=== audit-after ===
+{'fallback_literal_visible': False, 'changed_report_status': 'UNAVAILABLE'}
+Source display redacts fallback, rejects changed source, and regenerated reports recover status and downloads.
+
+=== master-unit ===
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/REDACTED/Documents/Codex/2026-12-13/files-mentioned-by-the-user-untitled/outputs/aegis
+
+
+ Test Files  2 passed (2)
+      Tests  36 passed (36)
+   Start at  20:33:15
+   Duration  1.41s (tests 59%, import 32%, transform 9%, worker 1%)
+
+=== master-build ===
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-Bdf6Bplm.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-DXxiloHv.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-BeCglBFi.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-DlqemFBm.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-DPRe36ek.js              0.24 kB │ gzip:   0.19 kB
+dist/assets/refresh-cw-CiBcKQlz.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-CqOSYiTp.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-BEba2nqn.js              8.61 kB │ gzip:   2.70 kB
+dist/assets/ProjectsScreen-DVJn9P5z.js             8.83 kB │ gzip:   2.56 kB
+dist/assets/IssuesScreen-zQ3repR_.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-CWWXXAqo.js   10.55 kB │ gzip:   3.08 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-CptN9b4p.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/EngineeringGapsScreen-BBvkOj-g.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/AskAiScreen-DNVW_S6b.js               17.75 kB │ gzip:   5.50 kB
+dist/assets/ArchitectureScreen-MsbpBntJ.js        55.83 kB │ gzip:  18.60 kB
+dist/assets/ExplorerScreen-Ccu9y6l7.js            66.89 kB │ gzip:  20.52 kB
+dist/assets/dist-hRlLyv1K.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-BA9e7LIG.js                    287.16 kB │ gzip:  88.45 kB
+dist/assets/OverviewScreen-ChU-qH2y.js           440.39 kB │ gzip: 121.93 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 598ms
+
+=== master-matrix ===
+Education passed
+Healthcare passed
+Portfolio passed
+SaaS passed
+AIWorkflow passed
+Booking passed
+Internal passed
+Social passed
+DeveloperTools passed
+Custom passed
+Commerce passed
+DisconnectedUI passed
+SyntaxFixture passed
+13 product variants passed. Known syntax defect and clean syntax cases distinguished. This matrix does not assess runtime or industry compliance.
+
+=== master-browser ===
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 4, 'indexingDurationMs': 141, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 10}, 'documentGenerationDurationMs': 272, 'analysisDurationMs': 508, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 4}
+01_Project_Audit_and_Remediation.docx 20683
+02_Engineering_Capabilities_and_Upgrade.docx 38690
+03_Complete_Project_Handbook.docx 17008
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 20682
+02_Engineering_Capabilities_and_Upgrade.docx 38690
+03_Complete_Project_Handbook.docx 17008
+01_Project_Audit_and_Remediation.docx 20682
+02_Engineering_Capabilities_and_Upgrade.docx 38690
+03_Complete_Project_Handbook.docx 17008
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 20683
+02_Engineering_Capabilities_and_Upgrade.docx 38689
+03_Complete_Project_Handbook.docx 17006
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <USER>\AppData\Local\Temp\aegis-test-4xo3_bit
+Both prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+=== master-charts ===
+CH01 {'Critical': 1, 'High': 0, 'Medium': 0, 'Low': 0, 'Informational': 1}
+CH02 {'Code Hygiene & Dead Code': 1, 'Syntax & Build Integrity': 1}
+CH03 {'Confirmed': 1, 'Suspected': 1}
+CH04 {'Backend source': 1, 'Configuration': 1, 'Documentation': 1, 'Frontend source': 1, 'Shared source': 1}
+CH05 {'Node.js': 2, 'JavaScript': 1, 'React': 1}
+CH06 {'PRESENT EVIDENCED': 0, 'PRESENT UNVERIFIED': 0, 'DEFECTIVE': 0, 'PARTIAL': 1, 'MISSING': 6, 'UNKNOWN': 6, 'NOT APPLICABLE': 12}
+CH07 {'P0': 2, 'P1': 4, 'P2': 1, 'P3': 0}
+CH08 {'Meaningful Indexed': 5, 'Excluded (Deps/Build/Binary)': 1}
+CH09 {'Core': 2}
+CH10 {'understanding #1 (failed)': 123}
+CH11 {'Ready': 3, 'Failed': 0, 'Unavailable': 0}
+All 11 chart values match saved run data. Excluded entries and scoped provider durations verified.
+
+=== master-product ===
+Evidence folder <USER>\AppData\Local\Temp\aegis-test-ehoyzluk
+Custom product intent, disconnected workflow, API, browser, three reports, approved UPR and restart verified.
+Five fixtures retained all 22 departments, grounded file references and partial acceptance when verification was incomplete.
+
+=== master-recovery ===
+<USER>\AppData\Local\Temp\aegis-test-tqae_me1
+Extraction interrupted, no project published
+INDEXING interruption recorded after restart
+INDEXING retry and download passed
+MAPPING interruption recorded after restart
+MAPPING retry and download passed
+GENERATING_PROMPTS interruption recorded after restart
+GENERATING_PROMPTS retry and download passed
+GENERATING_DOCUMENTS interruption recorded after restart
+GENERATING_DOCUMENTS retry and download passed
+Active cancellation retained after worker exit
+
+=== master-complex ===
+Complex 2809 files 1 confirmed 25 controls 4581 ms [203873, 439390, 749966] run_aaae145d3bd5
+2809 files 2805 edges 11.19 seconds total; 3 complete downloads during regeneration
+
+=== master-sample-word ===
+01_Project_Audit_and_Remediation.docx 10 pages
+02_Engineering_Capabilities_and_Upgrade.docx 22 pages
+03_Complete_Project_Handbook.docx 6 pages

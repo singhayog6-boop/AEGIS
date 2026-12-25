@@ -1,0 +1,12 @@
+{
+  "project": "B02",
+  "expected_type": "T13_API",
+  "industry": "generic",
+  "expected_verdict": "AMBER",
+  "planted": [
+    { "id": "P1", "rule_hint": "L14", "severity": "medium", "where": "server.ts", "description": "Swallowed exception in an empty catch block" },
+    { "id": "P2", "rule_hint": "C14", "severity": "low", "where": "server.ts", "description": "ITEM_LIMIT used but missing from .env.example" }
+  ],
+  "expected_missing_modules": [],
+  "expected_stub_features": []
+}

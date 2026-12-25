@@ -1,0 +1,179 @@
+--- fix-lint ---
+
+> aegis-ai@1.0.0 lint
+> tsc --noEmit
+
+
+
+--- fix-tests ---
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  3 passed (3)
+      Tests  42 passed (42)
+   Start at  13:16:28
+   Duration  2.77s (tests 57%, import 34%, transform 8%, worker 1%)
+
+
+
+--- fix-build ---
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-Q8MaAbmd.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-4pvrFn1u.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-DyjwpCl2.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-CYn0WchN.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-IKWiCxca.js              0.24 kB │ gzip:   0.18 kB
+dist/assets/refresh-cw-CSM1tgsu.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-P1Awc7D6.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-Bh3eX7Ha.js              8.64 kB │ gzip:   2.71 kB
+dist/assets/ProjectsScreen-DhyLV18E.js             8.83 kB │ gzip:   2.56 kB
+dist/assets/IssuesScreen-CyTRQ2aI.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-IGYkM7BC.js   10.45 kB │ gzip:   3.04 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-B-cTQlBD.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/AskAiScreen-0ypfMguC.js               16.53 kB │ gzip:   5.14 kB
+dist/assets/EngineeringGapsScreen-BnuiTZrA.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/ArchitectureScreen-Cvz6SvmR.js        55.64 kB │ gzip:  18.52 kB
+dist/assets/ExplorerScreen-7v-Cv_IJ.js            66.66 kB │ gzip:  20.43 kB
+dist/assets/dist-Chi5H4oe.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-CKFat6Hu.js                    286.49 kB │ gzip:  88.21 kB
+dist/assets/OverviewScreen-CSG1t-IY.js           437.20 kB │ gzip: 121.06 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 1.08s
+
+
+--- fix-acceptance ---
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 5, 'indexingDurationMs': 155, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'documentGenerationDurationMs': 323, 'analysisDurationMs': 538, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 2}
+01_Project_Audit_and_Remediation.docx 19549
+02_Engineering_Capabilities_and_Upgrade.docx 33161
+03_Complete_Project_Handbook.docx 16588
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 19549
+02_Engineering_Capabilities_and_Upgrade.docx 33161
+03_Complete_Project_Handbook.docx 16588
+01_Project_Audit_and_Remediation.docx 19549
+02_Engineering_Capabilities_and_Upgrade.docx 33161
+03_Complete_Project_Handbook.docx 16588
+Persistence, database integrity, canonical prompt, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 19549
+02_Engineering_Capabilities_and_Upgrade.docx 33161
+03_Complete_Project_Handbook.docx 16588
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-c8laf063
+All three prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+
+--- fix-recovery ---
+<user>\AppData\Local\Temp\aegis-test-hux8ib41
+Extraction interrupted, no project published
+INDEXING interruption recorded after restart
+INDEXING retry and download passed
+MAPPING interruption recorded after restart
+MAPPING retry and download passed
+GENERATING_PROMPTS interruption recorded after restart
+GENERATING_PROMPTS retry and download passed
+GENERATING_DOCUMENTS interruption recorded after restart
+GENERATING_DOCUMENTS retry and download passed
+Active cancellation retained after worker exit
+
+
+--- fix-complex ---
+Complex 2809 files 1 confirmed 25 controls 12672 ms [110895, 547359, 438679] run_d023d0d425c7
+2809 files 2805 edges 29.89 seconds total; 3 complete downloads during regeneration
+
+--- detail-audit-2026-12-14 ---
+Root cause of the constant PARTIAL run status: departmentGatePassed() required
+verificationStatus='VERIFIED' and applicability='NOT_APPLICABLE', neither of which
+assessDepartments() ever emitted. The gate was a compile-time-false constant and
+COMPLETED was unreachable. Corrected: irrelevant departments are now explicitly
+NOT_APPLICABLE and the gate checks evidence coverage instead of runtime VERIFIED.
+Offline runs still correctly end PARTIAL because aiComplete=false (no cloud model).
+
+Route-review placeholders were relabeled from "Suspected • pending verification"
+to "Pending • no model verification" and the reviewedChecks counter was updated;
+a fast 10-item list is now visibly unvalidated rather than looking like findings.
+Stage timings remain real Date.now() deltas: indexing ~82 ms and DOCX ~100-230 ms
+for a 4-5 file fixture, while local-model route review takes ~55 s.
+
+Debug/audit logging now emits analysis_stage_completed (with status, units,
+evidence and limitation counts), analysis_stage_failed and analysis_run_completed
+(with partial-stage count, coverage-note count, aiComplete and gate result).
+Observed log line:
+{"event":"analysis_run_completed","level":"warn","detail":"PARTIAL | 1 partial stages | 6 coverage notes | aiComplete=false | departmentEvidenceGate=false"}
+
+Cross-verification and live browser checks: after route review the snapshot is
+served locally and rendered page by page in headless Chrome (title, content and
+broken links recorded). The cross-verification step then compares deterministic
+backend facts with the AI draft understanding and that browser evidence. A
+correction is integrated only when it cites an evidence excerpt verbatim;
+uncited model claims are discarded. The provider is chosen automatically:
+OpenRouter when connected, otherwise the installed Ollama model (auto-detected
+only when AEGIS_LOCAL_REVIEW_MODEL is unset), otherwise Gemini, otherwise
+deterministic output. HTTP 401 means the key was rejected; HTTP 503 means the
+upstream free provider is temporarily unavailable — both fall back locally.
+
+Provider activation and fallback: a key entered in Settings is now persisted in
+the protected data root and restored after restart (provider_persistence.py:
+"After restart: google/gemma-4-31b-it:free operational= True models= 11").
+Connecting activates the model immediately, so no separate Test click is needed
+before analysis, reports or Ask AI. Every provider decision is logged with
+ai_provider_selected; OpenRouter failure emits ai_provider_fallback and the
+local Ollama model takes over understanding, evidence review and Ask AI
+(local_fallback.py). Shared backend directives in aiDirectives.ts tell every
+provider exactly what each responsibility must return.
+
+Three-provider verification: tests/triple_verification.py runs VERIFY_MODE=backend,
+local and cloud. Backend: 11 stages, 2 findings, 3 reports, saved-data Ask AI with
+citations, 22 departments (Business logic PARTIAL), Overview 11 chart cards. Local:
+Ollama qwen3.5:4b validates route checks, 8 departments VERIFIED including
+Business logic, same Ask AI/Overview/download path. Cloud mode requires
+OPENROUTER_API_KEY and uses a free model for cloud analysis + streamed Ask AI
+while local review promotes departments.
+
+Model-backed verification: departmentCoverage.markModelVerifiedDepartments() promotes
+APPLICABLE departments to VERIFIED only when accepted Local LLM route checks validate
+every source path behind their evidence. Cloud candidate links and the unvalidated
+"no model verification" placeholders never promote anything. Verified: local route
+review suite now reports "Business logic verified by accepted model checks"; offline
+suites (no model) still keep every department PARTIAL/UNKNOWN.
+
+Re-verified after fixes: tsc --noEmit, 42/42 Vitest, vite build, acceptance.py,
+product_intelligence.py, master_product_matrix.py (13 variants) and
+local_route_review.py. Live cloud reasoning still requires a real API key.

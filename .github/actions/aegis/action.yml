@@ -1,0 +1,20 @@
+name: AEGIS analysis
+description: Run AEGIS headless static analysis and produce a SARIF file. Use from a checkout of the AEGIS repository (uses ./.github/actions/aegis).
+inputs:
+  path:
+    description: Directory to analyze.
+    required: false
+    default: '.'
+  out:
+    description: Output file; a .json name writes the AEGIS JSON envelope instead of SARIF.
+    required: false
+    default: aegis.sarif
+runs:
+  using: composite
+  steps:
+    - name: Run AEGIS
+      shell: bash
+      env:
+        AEGIS_PATH: ${{ inputs.path }}
+        AEGIS_OUT: ${{ inputs.out }}
+      run: npx tsx "$GITHUB_ACTION_PATH/../../../scripts/analyze.ts" --path "$AEGIS_PATH" --out "$AEGIS_OUT"

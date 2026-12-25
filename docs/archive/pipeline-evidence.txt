@@ -1,0 +1,123 @@
+
+--- stages-final-tests ---
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 <repository>
+
+
+ Test Files  2 passed (2)
+      Tests  35 passed (35)
+   Start at  14:31:43
+   Duration  2.56s (tests 55%, import 34%, transform 11%, worker 1%)
+
+
+
+--- stages-final-build ---
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-D6Dn9Gck.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-C0NW_kDk.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-BYmdG30S.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-DO6hFP6w.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-D0co2o5L.js              0.24 kB │ gzip:   0.18 kB
+dist/assets/refresh-cw-Ci_h7q5m.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-Dq9iTCRD.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-2vOs4cMh.js              8.61 kB │ gzip:   2.69 kB
+dist/assets/ProjectsScreen-GZDe0AaI.js             8.83 kB │ gzip:   2.57 kB
+dist/assets/IssuesScreen-Be6pEcnC.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-BNzD78CX.js   10.55 kB │ gzip:   3.08 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-DcQqcsBv.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/AskAiScreen-DyCvICR6.js               16.53 kB │ gzip:   5.14 kB
+dist/assets/EngineeringGapsScreen-CCTkFgDb.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/ArchitectureScreen-mzpwulxb.js        55.64 kB │ gzip:  18.52 kB
+dist/assets/ExplorerScreen-DJab5-89.js            66.66 kB │ gzip:  20.44 kB
+dist/assets/dist-DHDL0O1H.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-DqHVhI2H.js                    286.53 kB │ gzip:  88.23 kB
+dist/assets/OverviewScreen-BvgHfJTN.js           437.46 kB │ gzip: 121.17 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 916ms
+
+
+--- stages-integrity ---
+understand_project COMPLETED 5 3 ['Static classification completed. Cloud enrichment is optional.', '1 files without grammar-level parsing. See run metrics for file coverage.', 'Cloud AI processing was not authorized for this run; deterministic static understanding applied.']
+review_routes PARTIAL 5 1 ['Local model review disabled', '0 validated checks across 0 fully processed routes.']
+generate_documents COMPLETED 257 3 []
+validate_outputs COMPLETED 5 3 ['Stored report files checked against recorded sizes and hashes.']
+Archive modification blocked a new analysis
+
+
+--- stages-browser ---
+Development health passed
+Provider unavailable with no key, as required
+Host, Origin, inspection consent, cloud override and Ask AI denials passed
+PARTIAL None {'uploadDurationMs': 11, 'indexingDurationMs': 409, 'coverage': [{'path': 'broken.ts', 'language': 'TypeScript', 'parser': 'Structural parse unavailable. Pattern fallback only.', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 1}, {'path': 'package.json', 'language': 'JSON', 'syntax': 'JSON', 'symbols': 0, 'imports': 0, 'errors': 0}, {'path': 'server.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 1, 'errors': 0}, {'path': 'src/App.tsx', 'language': 'TypeScript (TSX)', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 2, 'imports': 1, 'errors': 0}, {'path': 'src/utils.ts', 'language': 'TypeScript', 'parser': 'Babel AST and esbuild', 'syntax': 'esbuild', 'symbols': 0, 'imports': 0, 'errors': 0}], 'byLanguage': {'TypeScript': {'indexed': 3, 'parsed': 3}, 'JSON': {'indexed': 1, 'parsed': 1}, 'TypeScript (TSX)': {'indexed': 1, 'parsed': 1}}, 'routeReview': {'discovered': 1, 'reviewed': 0, 'suspected': 10}, 'documentGenerationDurationMs': 430, 'analysisDurationMs': 955, 'aiComplete': False, 'meaningfulCount': 5, 'limitations': 3}
+01_Project_Audit_and_Remediation.docx 18629
+02_Engineering_Capabilities_and_Upgrade.docx 33199
+03_Complete_Project_Handbook.docx 16655
+Tampered single and bulk downloads blocked
+01_Project_Audit_and_Remediation.docx 18629
+02_Engineering_Capabilities_and_Upgrade.docx 33200
+03_Complete_Project_Handbook.docx 16655
+01_Project_Audit_and_Remediation.docx 18629
+02_Engineering_Capabilities_and_Upgrade.docx 33200
+03_Complete_Project_Handbook.docx 16655
+Persistence, database integrity, project prompts, handbook coverage and unchanged source passed
+Partial retry passed
+Two identical projects retained independent findings
+01_Project_Audit_and_Remediation.docx 18628
+02_Engineering_Capabilities_and_Upgrade.docx 33198
+03_Complete_Project_Handbook.docx 16655
+Historical evidence and prompts retained after second run and regeneration
+Keyboard navigation and page width 1024 []
+Keyboard navigation and page width 1440 []
+Keyboard navigation and page width 1920 []
+Keyboard navigation and page width 2560 []
+Native zoom shortcut innerWidth 2560 2560
+Upload opened. Fixture location <user>\AppData\Local\Temp\aegis-test-2jdkc6wh
+Both prompt viewer and clipboard comparisons passed
+Browser ZIP upload, local authorization and Download All passed
+Write rate limit and Retry-After passed
+
+
+--- stages-recovery ---
+<user>\AppData\Local\Temp\aegis-test-uo3idrl1
+Extraction interrupted, no project published
+INDEXING interruption recorded after restart
+INDEXING retry and download passed
+MAPPING interruption recorded after restart
+MAPPING retry and download passed
+GENERATING_PROMPTS interruption recorded after restart
+GENERATING_PROMPTS retry and download passed
+GENERATING_DOCUMENTS interruption recorded after restart
+GENERATING_DOCUMENTS retry and download passed
+Active cancellation retained after worker exit
+
+
+--- stages-live ---
+Stage durations {'understand_project': 3, 'review_routes': 59307, 'generate_documents': 268, 'validate_outputs': 6}
+Local model available Local LLM review � bounded excerpts only ['Does authentication verify the session or token, enforce expiry and honor logout? Suspected � insufficient evidence to resolve this check', 'Does authorization enforce both ownership and the required role? Suspected � insufficient evidence to resolve this check', 'Do input types, extra fields, empty values and bounds match the request schema? Suspected � insufficient evidence to resolve this check', 'Are negative, zero and decimal amounts handled correctly, including rounding and refunds? Suspected � insufficient evidence to resolve this check', 'Do repeated requests preserve the intended outcome? Suspected � insufficient evidence to resolve this check', 'Do parallel requests preserve the intended outcome? Suspected � insufficient evidence to resolve this check', 'Do failures roll back related writes and side effects? Suspected � insufficient evidence to resolve this check', 'Are webhook signatures verified and repeat delivery handled safely? Suspected � insufficient evidence to resolve this check', 'Are async operations awaited and cache entries scoped and invalidated? Suspected � insufficient evidence to resolve this check', 'Are rate limits scoped to a trusted client identity? Suspected � insufficient evidence to resolve this check']
+Real local model route and README checklist appeared in the downloaded report.
+Restart and Retry reused saved route batches: 4

@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --aegis-bg: #F6F7F9;
+  --aegis-sidebar: #ECEFF3;
+  --aegis-panel: #FFFFFF;
+  --aegis-elevated: #F1F4F8;
+  --aegis-border: #D4DBE4;
+  --aegis-text: #11161E;
+  --aegis-text-secondary: #4E5B6E;
+  --aegis-accent: #1E7E63;
+  --aegis-accent-soft: rgba(30, 126, 99, 0.12);
+  --aegis-warning: #B4690E;
+  --aegis-critical: #C23B3B;
+  --aegis-info: #2C5EA8;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.dark {
+  --aegis-bg: #101216;
+  --aegis-sidebar: #13161B;
+  --aegis-panel: #16191F;
+  --aegis-elevated: #1D222A;
+  --aegis-border: #303741;
+  --aegis-text: #ECEFF1;
+  --aegis-text-secondary: #AAB3BF;
+  --aegis-accent: #8EC8B5;
+  --aegis-accent-soft: rgba(142, 200, 181, 0.12);
+  --aegis-warning: #F1BE71;
+  --aegis-critical: #EF9292;
+  --aegis-info: #8BAFE8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--aegis-bg);
+    color: var(--aegis-text);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom restrained scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--aegis-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--aegis-text-secondary);
+}
+
+/* React Flow Observatory theme integration */
+.react-flow__controls {
+  background: var(--aegis-panel) !important;
+  border: 1px solid var(--aegis-border) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.react-flow__controls-button {
+  background: var(--aegis-panel) !important;
+  border-bottom: 1px solid var(--aegis-border) !important;
+  fill: var(--aegis-text) !important;
+  color: var(--aegis-text) !important;
+}
+
+.react-flow__controls-button:hover {
+  background: var(--aegis-elevated) !important;
+}
+
+.react-flow__minimap {
+  background: var(--aegis-panel) !important;
+  border: 1px solid var(--aegis-border) !important;
+  border-radius: 8px !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
+
+:focus-visible { outline: 2px solid var(--aegis-accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior:auto !important; }
+}

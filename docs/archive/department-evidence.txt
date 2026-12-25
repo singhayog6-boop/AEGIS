@@ -1,0 +1,61 @@
+
+> aegis-ai@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/REDACTED/Documents/Codex/2026-12-13/files-mentioned-by-the-user-untitled/outputs/aegis
+
+
+ Test Files  2 passed (2)
+      Tests  35 passed (35)
+   Start at  20:26:43
+   Duration  1.57s (tests 57%, import 32%, transform 10%, worker 1%)
+
+
+
+> aegis-ai@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 2295 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    1.27 kB │ gzip:   0.57 kB
+dist/assets/index-CdTjwops.css                    47.77 kB │ gzip:   8.93 kB
+dist/assets/square-Bdf6Bplm.js                     0.13 kB │ gzip:   0.14 kB
+dist/assets/search-DXxiloHv.js                     0.16 kB │ gzip:   0.16 kB
+dist/assets/copy-BeCglBFi.js                       0.22 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-DlqemFBm.js              0.23 kB │ gzip:   0.18 kB
+dist/assets/external-link-DPRe36ek.js              0.24 kB │ gzip:   0.19 kB
+dist/assets/refresh-cw-CiBcKQlz.js                 0.31 kB │ gzip:   0.21 kB
+dist/assets/circle-x-CqOSYiTp.js                   0.32 kB │ gzip:   0.20 kB
+dist/assets/ReportsScreen-BEba2nqn.js              8.61 kB │ gzip:   2.70 kB
+dist/assets/ProjectsScreen-DVJn9P5z.js             8.83 kB │ gzip:   2.56 kB
+dist/assets/IssuesScreen-zQ3repR_.js              10.07 kB │ gzip:   2.83 kB
+dist/assets/AnalysisWorkspaceScreen-CWWXXAqo.js   10.55 kB │ gzip:   3.08 kB
+dist/assets/d3-interpolate-D_HhWvCU.js            15.21 kB │ gzip:   6.25 kB
+dist/assets/SettingsScreen-CptN9b4p.js            15.31 kB │ gzip:   4.03 kB
+dist/assets/EngineeringGapsScreen-BBvkOj-g.js     16.64 kB │ gzip:   3.82 kB
+dist/assets/AskAiScreen-DNVW_S6b.js               17.75 kB │ gzip:   5.50 kB
+dist/assets/ArchitectureScreen-MsbpBntJ.js        55.83 kB │ gzip:  18.60 kB
+dist/assets/ExplorerScreen-Ccu9y6l7.js            66.89 kB │ gzip:  20.52 kB
+dist/assets/dist-hRlLyv1K.js                     234.35 kB │ gzip:  79.36 kB
+dist/assets/index-BA9e7LIG.js                    287.16 kB │ gzip:  88.45 kB
+dist/assets/OverviewScreen-ChU-qH2y.js           440.39 kB │ gzip: 121.93 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use no memo" in "node_modules/react-compiler-runtime/dist/index.js" may not be preserved when bundling.
+    ╭─[ node_modules/react-compiler-runtime/dist/index.js:14:1 ]
+    │
+ 14 │ "use no memo";
+    │ ───────┬──────  
+    │        ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 946ms
+
+Evidence folder <user>\AppData\Local\Temp\aegis-test-a6yaw1ql
+Custom product intent, disconnected workflow, API, browser, three reports, approved UPR and restart verified.
+Five fixtures retained all 22 departments, grounded file references and partial acceptance when verification was incomplete.
